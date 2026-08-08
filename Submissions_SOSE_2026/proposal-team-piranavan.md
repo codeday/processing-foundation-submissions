@@ -1,4 +1,4 @@
-# Proposal Submission Jesse Baugh — SOSE 2026
+# Proposal Submission Jesse Baugh — SOSE+ 2026
 
 > This proposal outlines a new Diagnostics & Health Dashboard designed to give Maxun’s no‑code users clear, readable insight into robot failures. As Maxun continues to expand its automation capabilities, the need for accessible, structured diagnostics becomes increasingly important. This project introduces a foundation for consistent, user‑friendly error visibility through backend state aggregation, log‑parsing and clustering, and a dedicated frontend health page.
 
