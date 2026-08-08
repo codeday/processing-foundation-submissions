@@ -141,6 +141,7 @@ Deliverables include RobotHealthPage.tsx and clickable status indicators in Reco
 
 Week 5 (Aug 26 - Aug 28): Finalize i18n support, integration testing, and PR review. 
 Deliverables include multi-language strings, E2E validation, and submitted GitHub PR.
+
 ---
 
 ## Deliverables* 📦
